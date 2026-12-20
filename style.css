@@ -16,3 +16,30 @@ header {
     font-style: italic;
     font-size: 19px;
 }
+
+.masterContent {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.super {
+    background: linear-gradient(0deg, rgb(201, 188, 244) 0%, rgb(255, 255, 255) 95.83%);
+    width: 100%;
+    height: 300px;
+}
+
+.head {
+    margin-top: 70px;
+    height: 145px;
+}
+
+.masterHeading {
+    font-size: 48px;
+    color: rgb(2,6,12,0.75);
+    font-weight: 800;
+}
+
+masterImage {
+    margin-top: 0px;
+}
