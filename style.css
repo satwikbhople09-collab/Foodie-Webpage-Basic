@@ -40,6 +40,77 @@ header {
     font-weight: 800;
 }
 
-masterImage {
+.masterImage {
     margin-top: 0px;
+}
+
+.top {
+    font-size: 24px;
+    color: rgba(57, 89, 137, 0.92);
+}
+
+.cont {
+    display: flex;
+    flex-direction: row;
+    padding: 6px;
+}
+
+#a img,
+#b img,
+#c img,
+#d img {
+    padding: 8px;
+}
+
+.top {
+    font-size: 24px;
+    color: rgba(57, 89, 137, 0.92);
+}
+
+.cont {
+    display: flex;
+    flex-direction: row;
+    padding: 6px;
+}
+
+#a img,
+#b img,
+#c img,
+#d img {
+    padding: 8px;
+}
+
+.party {
+    font-family: cursive;
+}
+
+.tab {
+    width: 80%;
+}
+
+th,
+td {
+    padding: 10px;
+    border: 1px solid #000000;
+}
+
+tr:hover {
+    background-color: rgb(118, 162, 243);
+}
+
+li {
+    padding: 8px;
+}
+
+footer {
+    background-color: black;
+    color: aliceblue;
+    height: 44px;
+    margin-top: 16px;
+    margin-bottom: 16px;
+    border-radius: 16px;
+}
+
+.last {
+    font-family: cursive;
 }
